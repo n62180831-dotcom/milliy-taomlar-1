@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Milliy Taomlar loyihasi bilan bog'lanish va fikr bildirish.">
+    <title>Bog'lanish | Milliy Taomlar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✦</span>
+            MILLIY<span class="gold">TAOMLAR</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Bosh sahifa</a>
+            <a href="about.html">Oshxona tarixi</a>
+            <a href="contact.html" class="active">Bog'lanish</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-btn" onclick="toggleTheme()">☾</button>
+            <a href="index.html" class="nav-button">Bosh sahifa</a>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<section class="page-banner contact-banner">
+    <div class="container">
+        <span class="section-tag">BIZ BILAN MULOQOT</span>
+        <h1>Fikrlaringiz<br><span>biz uchun muhim.</span></h1>
+        <p>
+            Savol, taklif yoki milliy taomlar haqida
+            qo'shimcha ma'lumot bo'lsa, bizga yozing.
+        </p>
+    </div>
+</section>
+
+<section class="container contact-layout">
+
+    <div class="contact-description">
+        <span class="section-tag">ALOQA MA'LUMOTLARI</span>
+        <h2>Milliy merosni birgalikda targ'ib qilaylik.</h2>
+
+        <p>
+            Ushbu loyiha O'zbekiston milliy oshxonasi,
+            uning tarixi va turli hududlardagi pazandachilik
+            an'analarini yoritishga bag'ishlangan.
+        </p>
+
+        <p>
+            Sizning fikr va takliflaringiz loyihani yanada
+            mazmunli va foydali qilishga yordam beradi.
+        </p>
+
+        <div class="contact-detail">
+            <span>📍</span>
+            <div>
+                <h3>Loyiha hududi</h3>
+                <p>O'zbekiston Respublikasi</p>
+            </div>
+        </div>
+
+        <div class="contact-detail">
+            <span>📚</span>
+            <div>
+                <h3>Loyiha yo'nalishi</h3>
+                <p>Milliy oshxona, tarix va madaniyat</p>
+            </div>
+        </div>
+
+        <div class="contact-detail">
+            <span>💬</span>
+            <div>
+                <h3>Murojaatlar</h3>
+                <p>Savollar, takliflar va fikr-mulohazalar</p>
+            </div>
+        </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+        <div class="form-heading">
+            <span class="section-tag">MUROJAAT FORMASI</span>
+            <h2>Xabar yuborish</h2>
+            <p>Barcha kerakli maydonlarni to'ldiring.</p>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="fullName">Ism va familiya</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Ismingizni kiriting"
+                    required
+                    minlength="3"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Elektron pochta</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@gmail.com"
+                    required
+                >
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="topic">Murojaat mavzusi</label>
+            <select id="topic" name="topic" required>
+                <option value="">Mavzuni tanlang</option>
+                <option value="Savol">Savol</option>
+                <option value="Taklif">Taklif</option>
+                <option value="Milliy taomlar">Milliy taomlar haqida</option>
+                <option value="Tarix">Tarix va an'analar haqida</option>
+                <option value="Boshqa">Boshqa</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="favoriteFood">Sizning sevimli milliy taomingiz</label>
+            <select id="favoriteFood" name="favoriteFood">
+                <option value="">Taomni tanlang</option>
+                <option>Palov</option>
+                <option>Somsa</option>
+                <option>Lag'mon</option>
+                <option>Manti</option>
+                <option>Norin</option>
+                <option>Chuchvara</option>
+                <option>Boshqa</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Xabaringiz</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Fikr yoki taklifingizni yozing..."
+                required
+                minlength="10"
+            ></textarea>
+        </div>
+
+        <label class="agreement">
+            <input type="checkbox" id="agreement" required>
+            <span>Ma'lumotlarimni forma orqali yuborishga roziman.</span>
+        </label>
+
+        <button type="submit" class="btn btn-gold submit-btn">
+            Xabarni yuborish →
+        </button>
+
+        <p id="formResult" class="form-result" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<section class="contact-bottom">
+    <div class="container">
+        <span class="section-tag">BIZNING MAQSADIMIZ</span>
+        <h2>O'zbek oshxonasi merosini kelajak avlodlarga yetkazish.</h2>
+        <p>
+            Milliy taomlarimizni o'rganish, qadrlash va
+            tanitish — barchamizning umumiy vazifamiz.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-main">
+        <div>
+            <a href="index.html" class="logo">MILLIY<span class="gold">TAOMLAR</span></a>
+            <p>O'zbekiston milliy oshxonasiga bag'ishlangan axborot loyihasi.</p>
+        </div>
+        <div>
+            <h3>Sahifalar</h3>
+            <a href="index.html">Bosh sahifa</a>
+            <a href="about.html">Oshxona tarixi</a>
+            <a href="contact.html">Bog'lanish</a>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>© 2026 Milliy Taomlar.</p>
+        <span>Milliy merosimiz — faxrimiz.</span>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

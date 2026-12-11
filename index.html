@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O'zbekiston milliy taomlari, ularning tarixi, retseptlari va pazandachilik an'analari.">
+    <title>Milliy Taomlar | O'zbekiston Gastronomiyasi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✦</span>
+            MILLIY<span class="gold">TAOMLAR</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Bosh sahifa</a>
+            <a href="about.html">Oshxona tarixi</a>
+            <a href="contact.html">Bog'lanish</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-btn" onclick="toggleTheme()" aria-label="Tungi rejim">☾</button>
+            <a href="#taomlar" class="nav-button">Taomlarni ko'rish</a>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <span class="eyebrow">O'ZBEKISTONNING BOY GASTRONOMIK MEROSI</span>
+
+        <h1>Bir dasturxonda<br>
+            <span>butun bir tarix.</span>
+        </h1>
+
+        <p>
+            Asrlar davomida shakllangan pazandachilik san'ati,
+            betakror milliy ta'mlar va xalqimizning mehmondo'stlik
+            an'analari bilan yaqindan tanishing.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#taomlar" class="btn btn-gold">Milliy taomlarni kashf etish →</a>
+            <a href="about.html" class="btn btn-outline">Bizning merosimiz</a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>12+</strong>
+                <span>Milliy taomlar</span>
+            </div>
+            <div>
+                <strong>14</strong>
+                <span>Hududiy birlik</span>
+            </div>
+            <div>
+                <strong>100+</strong>
+                <span>Yillik an'analar</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="intro-section container">
+    <div class="intro-heading">
+        <span class="section-tag">GASTRONOMIK MEROS</span>
+        <h2>Oshxona — bu shunchaki taom emas.</h2>
+    </div>
+
+    <div class="intro-description">
+        <p>
+            O'zbek milliy oshxonasi xalqimizning tarixi, turmush tarzi,
+            iqlimi va madaniy qadriyatlari bilan chambarchas bog'liq.
+            Har bir hududning o'ziga xos taomlari, mahsulotlari va
+            tayyorlash usullari mavjud.
+        </p>
+        <p>
+            Dasturxonimizdagi har bir taom ortida avlodlardan avlodlarga
+            o'tib kelayotgan tajriba, mehnat va o'ziga xos pazandachilik
+            an'analari mujassam.
+        </p>
+    </div>
+</section>
+
+<section class="food-section" id="taomlar">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">TANLAB OLING</span>
+                <h2>Milliy taomlar olami</h2>
+            </div>
+            <p>
+                O'zbek dasturxonining eng mashhur va sevimli
+                taomlari bilan tanishing.
+            </p>
+        </div>
+
+        <div class="food-toolbar">
+            <input
+                type="search"
+                id="foodSearch"
+                placeholder="Taom nomini qidiring..."
+                aria-label="Taomlarni qidirish"
+            >
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterFoods('all', this)">Barchasi</button>
+                <button class="filter-btn" onclick="filterFoods('asosiy', this)">Asosiy taomlar</button>
+                <button class="filter-btn" onclick="filterFoods('xamir', this)">Xamirli taomlar</button>
+                <button class="filter-btn" onclick="filterFoods('suyuq', this)">Suyuq taomlar</button>
+            </div>
+        </div>
+
+        <div class="food-grid">
+
+            <article class="food-card" data-category="asosiy" data-name="palov osh">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900" alt="Palov taomi">
+                    <span class="food-label">Milliy ramz</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">ASOSIY TAOM</span>
+                    <h3>O'zbek palovi</h3>
+                    <p>
+                        Guruch, go'sht, sabzi, piyoz va ziravorlar
+                        uyg'unligidan hosil bo'ladigan mashhur taom.
+                    </p>
+                    <button onclick="showRecipe('palov')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="xamir" data-name="somsa">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=900" alt="Somsa">
+                    <span class="food-label">Tandir an'anasi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">XAMIRLI TAOM</span>
+                    <h3>Tandir somsasi</h3>
+                    <p>
+                        Go'shtli masalliq, piyoz va ziravorlar solingan
+                        an'anaviy pishiriq.
+                    </p>
+                    <button onclick="showRecipe('somsa')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="xamir" data-name="lagmon lag'mon">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900" alt="Lag'mon">
+                    <span class="food-label">Sharqona ta'm</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">XAMIRLI TAOM</span>
+                    <h3>Lag'mon</h3>
+                    <p>
+                        Cho'zma xamir, go'sht va sabzavotli qayla
+                        bilan tayyorlanadigan mazali taom.
+                    </p>
+                    <button onclick="showRecipe('lagmon')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="xamir" data-name="manti">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=900" alt="Manti">
+                    <span class="food-label">Bug'da pishiriladi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">XAMIRLI TAOM</span>
+                    <h3>Manti</h3>
+                    <p>
+                        Yupqa xamir va qiymali masalliqdan tayyorlanib,
+                        bug'da pishiriladigan taom.
+                    </p>
+                    <button onclick="showRecipe('manti')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="suyuq" data-name="shorva sho'rva">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Sho'rva">
+                    <span class="food-label">An'anaviy taom</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">SUYUQ TAOM</span>
+                    <h3>Qaynatma sho'rva</h3>
+                    <p>
+                        Go'sht va turli sabzavotlar uzoq vaqt
+                        qaynatilib tayyorlanadigan taom.
+                    </p>
+                    <button onclick="showRecipe('shorva')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="xamir" data-name="chuchvara">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=900" alt="Chuchvara">
+                    <span class="food-label">Oilaviy taom</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">XAMIRLI TAOM</span>
+                    <h3>Chuchvara</h3>
+                    <p>
+                        Mayda tugilgan qiymali xamir bo'laklari
+                        qaynatib yoki boshqa usulda pishiriladi.
+                    </p>
+                    <button onclick="showRecipe('chuchvara')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="asosiy" data-name="norin">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=900" alt="Norin">
+                    <span class="food-label">Toshkent an'anasi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">ASOSIY TAOM</span>
+                    <h3>Norin</h3>
+                    <p>
+                        Yupqa kesilgan xamir, go'sht va ziravorlar
+                        bilan tayyorlanadigan an'anaviy taom.
+                    </p>
+                    <button onclick="showRecipe('norin')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="asosiy" data-name="dimlama">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Dimlama">
+                    <span class="food-label">Uy taomi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">ASOSIY TAOM</span>
+                    <h3>Dimlama</h3>
+                    <p>
+                        Go'sht va sabzavotlar o'z sharbatida
+                        past olovda dimlab pishiriladi.
+                    </p>
+                    <button onclick="showRecipe('dimlama')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="xamir" data-name="gumma">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=900" alt="Gumma">
+                    <span class="food-label">Ko'cha taomi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">XAMIRLI TAOM</span>
+                    <h3>Gumma</h3>
+                    <p>
+                        Turli masalliqlar solingan xamirni yog'da
+                        pishirish orqali tayyorlanadigan pishiriq.
+                    </p>
+                    <button onclick="showRecipe('gumma')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="suyuq" data-name="mastava">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Mastava">
+                    <span class="food-label">Uy oshxonasi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">SUYUQ TAOM</span>
+                    <h3>Mastava</h3>
+                    <p>
+                        Guruch, go'sht, sabzavotlar va ziravorlar
+                        bilan tayyorlanadigan quyuq sho'rva.
+                    </p>
+                    <button onclick="showRecipe('mastava')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="asosiy" data-name="hasip">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900" alt="Hasip">
+                    <span class="food-label">Qadimiy taom</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">ASOSIY TAOM</span>
+                    <h3>Hasip</h3>
+                    <p>
+                        Ayrim hududlarda an'anaviy usulda
+                        tayyorlanadigan o'ziga xos taom.
+                    </p>
+                    <button onclick="showRecipe('hasip')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="xamir" data-name="xonim">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=900" alt="Xonim">
+                    <span class="food-label">Bug'da pishiriladi</span>
+                </div>
+                <div class="food-content">
+                    <span class="food-category">XAMIRLI TAOM</span>
+                    <h3>Xonim</h3>
+                    <p>
+                        Yupqa xamirga kartoshka yoki boshqa masalliq
+                        solib, o'rab bug'da pishiriladi.
+                    </p>
+                    <button onclick="showRecipe('xonim')">Batafsil ma'lumot →</button>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" class="no-results">Bunday taom topilmadi. Boshqa nom bilan qidirib ko'ring.</p>
+
+        <div class="recipe-panel" id="recipe-result">
+            <h3>Taom haqida ma'lumot</h3>
+            <p>Yuqoridagi taomlardan birini tanlang. Uning tarixi, masalliqlari va tayyorlanish usuli shu yerda ko'rsatiladi.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="region-section">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">HUDUDIY XILMA-XILLIK</span>
+                <h2>Har bir viloyat — o'ziga xos ta'm</h2>
+            </div>
+            <p>O'zbekistonning turli hududlarida shakllangan pazandachilik an'analari.</p>
+        </div>
+
+        <div class="region-grid">
+            <article class="region-card">
+                <span>01</span>
+                <h3>Toshkent</h3>
+                <p>Norin, Toshkent palovi va turli xamirli taomlar.</p>
+            </article>
+            <article class="region-card">
+                <span>02</span>
+                <h3>Samarqand</h3>
+                <p>Samarqand palovi, nonlari va o'ziga xos osh tayyorlash usullari.</p>
+            </article>
+            <article class="region-card">
+                <span>03</span>
+                <h3>Farg'ona vodiysi</h3>
+                <p>Farg'onacha palov va an'anaviy tandir taomlari.</p>
+            </article>
+            <article class="region-card">
+                <span>04</span>
+                <h3>Buxoro</h3>
+                <p>Buxorocha osh va tarixiy pazandachilik an'analari.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="quote-section">
+    <div class="container quote-content">
+        <span class="section-tag">MILLIY QADRIYAT</span>
+        <h2>“Dasturxon — mehmondo'stlik va mehr-oqibat timsoli.”</h2>
+        <p>O'zbek xalqining asrlar davomida shakllangan an'analaridan biri.</p>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-main">
+        <div>
+            <a href="index.html" class="logo">MILLIY<span class="gold">TAOMLAR</span></a>
+            <p>O'zbekiston milliy oshxonasi va uning boy merosini o'rganishga bag'ishlangan loyiha.</p>
+        </div>
+
+        <div>
+            <h3>Sahifalar</h3>
+            <a href="index.html">Bosh sahifa</a>
+            <a href="about.html">Oshxona tarixi</a>
+            <a href="contact.html">Bog'lanish</a>
+        </div>
+
+        <div>
+            <h3>Yo'nalishlar</h3>
+            <a href="#taomlar">Milliy taomlar</a>
+            <a href="about.html">Tarix va an'analar</a>
+            <a href="contact.html">Fikr bildirish</a>
+        </div>
+    </div>
+
+    <div class="container footer-bottom">
+        <p>© 2026 Milliy Taomlar. O'zbekiston gastronomik merosiga bag'ishlanadi.</p>
+        <span>Milliy merosimiz — faxrimiz.</span>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
